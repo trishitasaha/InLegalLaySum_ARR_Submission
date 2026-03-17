@@ -1,0 +1,4 @@
+This is a sample dataset of InLegalLaySum for academic research.
+The dataset consists of two folders - Train and Test.
+Train set of InLegalLaySum dataset contains Judgement, Expert Written Summary (having high GFI / FKGL score) and Gemini generated simplified summary (having low GFI / FKGL score).
+Test set of InLegalLaySum dataset contains Judgement and Expert Written Summary (having low GFI / FKGL score).
